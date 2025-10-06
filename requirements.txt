@@ -1,0 +1,6 @@
+Django>=5.0,<6.0
+django-environ
+whitenoise
+psycopg2-binary
+django-tailwind
+Pillow
